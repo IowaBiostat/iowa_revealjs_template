@@ -1,0 +1,56 @@
+*.Rproj.user
+*.Rhistory
+*.RData
+*.Ruserdata
+*.Rproj
+.Rproj.user
+
+# Ignore files produced by template qmd file
+subset_coset-uiowa_statistics-2026-v1_files/
+
+# Don't commit the output
+**/*.html
+
+# Ignore image files
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.bmp
+**/*.tiff
+**/*.svg
+**/*.webp
+
+
+# Ignore compressed files
+**/*.zip
+
+**/*.tar
+**/*.tar.gz
+**/*.tgz
+**/*.tar.bz2
+**/*.tbz2
+**/*.tar.xz
+**/*.txz
+**/*.rar
+**/*.7z
+**/*.gz
+**/*.bz2
+**/*.xz
+**/*.lz
+**/*.lzma
+**/*.Z
+**/*.zst
+
+
+
+# Ignore common LaTeX auxiliary files
+**/*.aux
+**/*.log
+**/*.out
+**/*.toc
+**/*.lof
+**/*.lot
+**/*.fls
+**/*.fdb_latexmk
+**/*.synctex.gz
