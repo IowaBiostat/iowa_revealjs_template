@@ -1,0 +1,188 @@
+/*-- scss:defaults --*/
+
+/* ---- Brand colors ---- */
+$uiowa-gold: #FFCD00;
+$uiowa-black: #000000;
+$uiowa-white: #FFFFFF;
+
+/* ---- Fonts ---- */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&display=swap');
+
+$presentation-heading-font: 'Montserrat', sans-serif;
+$presentation-font: 'Inter', sans-serif;
+
+/*-- scss:rules --*/
+
+/* 1. Expand the content area of every slide and align text left */
+.reveal .slides section:not(.title-slide) {
+  text-align: left !important;
+  padding-left: 2% !important; 
+  padding-right: 2% !important;
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* 2. Force headers and lists to start at the left margin */
+.reveal .slides section:not(.title-slide) h2,
+.reveal .slides section:not(.title-slide) ul,
+.reveal .slides section:not(.title-slide) p {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  width: 100% !important;
+  text-align: left !important;
+}
+
+/* 3. Re-indent bullets slightly so they are visible */
+.reveal ul {
+  padding-left: 1.2em !important;
+  list-style-position: outside !important;
+}
+
+/* 4. Restore Title Slide Centering */
+#title-slide {
+  text-align: center !important;
+  .title, .subtitle, .quarto-title-authors, .quarto-title-author-name {
+    text-align: center !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+  }
+}
+
+/* 5. Keep Footer Centered and Unshifted */
+.reveal .footer {
+  text-align: center !important;
+  width: 100% !important;
+  left: 0 !important;
+}
+
+#title-slide {
+  .title { color: #ffffff; }
+  .subtitle { color: #FFCD00; }
+  .quarto-title-author-name { color: #FFCD00; }
+}
+
+/* ---- Force logo size ---- */
+.reveal .slide-logo {
+  height: 90px !important;
+  max-height: unset !important;
+  width: auto !important;
+}
+
+/* ---- Base ---- */
+.reveal {
+  font-family: $presentation-font;
+  color: $uiowa-black;
+}
+
+/* ---- Headings ---- */
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: $presentation-heading-font;
+  font-weight: 700;
+}
+
+.reveal h1 { font-size: 2.2em; }
+.reveal h2 { font-size: 1.6em; }
+
+/* ---- Title slide with background image ---- */
+.reveal .title-slide {
+  background-image: url("img/black-tigerhawk-zoom-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: $uiowa-white;
+}
+
+.reveal .title-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+.reveal .title-slide > * {
+  position: relative;
+  z-index: 1;
+}
+
+.reveal .title-slide h1 { font-size: 2.8em; }
+
+/* ---- Section slide styling ---- */
+.reveal .section-slide {
+  text-align: center !important;
+}
+
+/* Ensure the header text is black and centered */
+.reveal .section-slide h2 {
+  position: relative;
+  z-index: 2;
+  font-size: 3em !important;
+  font-family: $presentation-heading-font;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #000000 !important; /* Force black text */
+  text-align: center !important;
+  margin: 0 auto !important;
+}
+
+/* Light overlay to help text pop against the gold pattern */
+.reveal .section-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.2); 
+  z-index: 1;
+}
+
+
+/* ---- Links ---- */
+.reveal a {
+  color: $uiowa-black;
+  text-decoration: underline;
+}
+
+/* ---- Reveal.js footer styling ---- */
+.reveal .footer p {
+  font-size: 2.0em !important;
+}
+
+/* Footer color on section slides */
+.section-slide .footer {
+  color: $uiowa-black !important;
+}
+
+
+/* ---- Level 1 (#) Section Header Styling ---- */
+
+/* Target the h1 specifically on the section title slides */
+.reveal .section.level1.slide h1,
+.reveal .title-slide.level1 h1,
+.reveal .slide.level1 h1 {
+  color: #ffffff !important; /*$uiowa-gold !important;*/
+  font-family: $presentation-heading-font !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  text-align: center !important;
+  margin-top: 0.5em !important;
+}
+
+/* If the header is actually inside a div (some themes do this) */
+.reveal .slide.level1 .title {
+  color: #ffffff !important; /*$uiowa-gold !important;*/
+}
+
+/* ---- Evenly spaced bullet lists ---- */
+.even-list ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  /* Control total height */
+  min-height: 60vh;
+}
+
+/* Optional: remove extra list spacing */
+.even-list ul li {
+  margin-top: 0;
+  margin-bottom: 0;
+}

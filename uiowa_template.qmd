@@ -1,0 +1,83 @@
+---
+title: "Let's Talk About Dan"
+subtitle: "Ain't he great?"
+author: "Daniel K. Sewell"
+format:
+  revealjs:
+    theme: [default, uiowa.scss]
+    footer: "Put running title here"
+    width: 1600  # Default is often 1050
+    height: 900
+    margin: 0.1
+    center: false
+    slide-number: false
+    logo: img/Block-IOWA-BLACK.png
+    transition: fade
+    background-transition: fade
+    title-slide-attributes:
+          data-background-image: img/black-tigerhawk-zoom-bg.png
+          data-background-size: cover
+          data-background-position: center
+          data-background-opacity: "1"
+          data-footer: "false"
+    self-contained: true
+    include-in-header:
+      text: |
+        <style>
+        /* When a slide with .section-slide is active, hide the logo */
+        body:has(.present.section-slide) .slide-logo {
+          display: none !important;
+        }
+        </style>
+---
+
+# Introduction
+
+## What did you eat for breakfast?
+
+- Eggs
+- French Toast
+- Coffee
+
+## Lunch  
+
+::: {.incremental}
+1. PB&J
+1. Eat it between meetings if you can.
+1. Or over a zoom meeting with video turned off if you can't.
+1. Better turn off audio, too.
+:::
+
+## Now on to supper {.even-list}
+
+* Street corn
+* Salsa
+* Skillet verde
+
+
+---
+
+## A math slide
+
+$$
+\begin{aligned}
+  y_{ij} &\sim \text{Bernoulli}(p_{ij}) \\
+  \text{logit}(p_{ij}) & = x_{ij}'\beta + s_i
+\end{aligned}
+$$
+
+---
+
+## Section Header  {background-image="img/gold-particle-pattern-zoom-bg.png" .section-slide .center data-logo="false" data-footer="false"}
+
+---
+
+* [We have to have more bullet points!]{.fragment data-fragment-index="0"}
+* [No we don't!]{.fragment data-fragment-index="1"}
+* [Yes we do!]{.fragment data-fragment-index="1"}
+* [No we don't!]{.fragment data-fragment-index="2"}
+* [Yes we do!]{.fragment data-fragment-index="2"}
+
+
+# Questions? (Ask someone else.)
+
